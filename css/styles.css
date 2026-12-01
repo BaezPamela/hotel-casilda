@@ -90,7 +90,7 @@ p { margin: 0 0 1em; }
 .checklist li::before { content: "✓"; position: absolute; left: 0; color: var(--oro); font-weight: 700; }
 .note { text-align: center; font-size: .85rem; color: var(--gris); margin-top: 2rem; }
 
-/* Photos: placeholder elegante si la imagen no existe */
+/* Photos: placeholder */
 .photo { position: relative; margin: 0; overflow: hidden; border-radius: var(--radius); box-shadow: var(--shadow);
   background: linear-gradient(135deg, #d9c9a8, #b89d6d); display: grid; place-items: center; }
 .photo::before { content: attr(data-label); position: absolute; color: rgba(74, 18, 25, .55); font-family: var(--serif); font-size: 1.3rem; font-weight: 600; text-align: center; padding: 1rem; }
@@ -114,7 +114,7 @@ p { margin: 0 0 1em; }
 .service h3 { font-size: 1.35rem; }
 .service p { color: var(--gris); margin: 0; font-size: .95rem; }
 
-/* Gallery */
+/* Galleria */
 .gallery {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -124,13 +124,13 @@ p { margin: 0 0 1em; }
 .gallery .g1 { grid-column: 1 / 3; grid-row: 1 / 3; }
 .gallery .g2 { grid-column: 3;     grid-row: 1; }
 .gallery .g3 { grid-column: 3;     grid-row: 2; }
-.gallery .g4 { grid-column: 4;     grid-row: 1 / 3; }  /* vertical: fachada */
-.gallery .g5 { grid-column: 1 / -1; grid-row: 3; }     /* panorámica */
+.gallery .g4 { grid-column: 4;     grid-row: 1 / 3; }  
+.gallery .g5 { grid-column: 1 / -1; grid-row: 3; }     
 
 .gallery .g5 img {
-  object-position: 100% 100%;      /* baja el encuadre: menos cielo */
-  transform: scale(1.15);         /* acerca la foto */
-  transform-origin: 50% 100%;     /* el zoom crece desde abajo, así recorta cielo */
+  object-position: 100% 100%;      
+  transform: scale(1.15);         
+  transform-origin: 50% 100%;     
 }
 
 @media (max-width: 860px) {
@@ -139,11 +139,11 @@ p { margin: 0 0 1em; }
   .gallery .g1, .gallery .g5 { grid-column: span 2; }
 }
 
-/* Map */
+/* Mapa */
 .map { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); min-height: 340px; }
 .map iframe { width: 100%; height: 100%; min-height: 340px; border: 0; }
 
-/* Contact */
+/* Contacto */
 .contact-list { list-style: none; padding: 0; margin: 1.5rem 0 0; }
 .contact-list li { margin-bottom: .6rem; }
 .contact-list a { color: #e3c68a; }
@@ -191,7 +191,7 @@ p { margin: 0 0 1em; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
-/* Botón flotante de WhatsApp */
+/* Botón de WhatsApp */
 .whatsapp-float {
   position: fixed;
   right: 1.25rem;
@@ -222,7 +222,7 @@ p { margin: 0 0 1em; }
   outline-offset: 2px;
 }
 
-/* En pantallas muy pequeñas lo achicamos un poco */
+
 @media (max-width: 480px) {
   .whatsapp-float {
     width: 50px;
@@ -231,7 +231,7 @@ p { margin: 0 0 1em; }
     bottom: 1rem;
   }
 }
-/* Logos de empresas (carrusel) */
+/* Logos carrusel */
 .section-logos { background: #fff; overflow: hidden; }
 .logos { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
 .logos-track { display: flex; align-items: center; width: max-content; list-style: none; margin: 0; padding: 0; }
@@ -251,7 +251,7 @@ p { margin: 0 0 1em; }
   .logos.is-animated .logos-track { animation: none; }
 }
 .photo img {
-  object-position: var(--pos, 50% 30%);              /* qué parte se ve */
-  transform: scale(var(--zoom, 1));                   /* ampliar */
+  object-position: var(--pos, 50% 30%);              
+  transform: scale(var(--zoom, 1));                
   transform-origin: var(--pos, 50% 50%);
 }

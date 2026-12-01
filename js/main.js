@@ -3,10 +3,10 @@
 
   
   const WHATSAPP_NUMBER = '543464623650'; 
-  // Año del footer
+  
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  // Header con sombra al hacer scroll
+  
   const header = document.querySelector('.site-header');
   const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 10);
   onScroll();
@@ -25,7 +25,7 @@
   });
   nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
 
-  // Animación de aparición al hacer scroll
+  // Animación al hacer scroll
   const items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver((entries) => {
@@ -41,7 +41,7 @@
     items.forEach(el => el.classList.add('visible'));
   }
 
-  // Lightbox de la galería (solo si la imagen existe)
+  // Lightbox de la galería
   document.querySelectorAll('.gallery .photo').forEach(fig => {
     fig.addEventListener('click', () => {
       const img = fig.querySelector('img');
@@ -57,7 +57,7 @@
     });
   });
 
-  // Fechas: egreso no puede ser anterior al ingreso
+ 
   const form = document.getElementById('contact-form');
   const msg = document.getElementById('form-msg');
   const ingreso = form.elements.ingreso;
@@ -67,7 +67,7 @@
   egreso.min = today;
   ingreso.addEventListener('change', () => { egreso.min = ingreso.value || today; });
 
-  // Carrusel de logos: duplica la lista para un loop continuo y sin saltos
+  
 const logos = document.querySelector('.logos');
 if (logos) {
   const track = logos.querySelector('.logos-track');
@@ -77,7 +77,7 @@ if (logos) {
     clone.setAttribute('aria-hidden', 'true');
     track.appendChild(clone);
   });
-  // Velocidad constante: ~4 segundos por logo
+  
   logos.style.setProperty('--logos-duration', `${Math.max(20, originals.length * 4)}s`);
   logos.classList.add('is-animated');
 }
@@ -119,7 +119,7 @@ if (backToTop) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 }
-  // Mostrar el botón de WhatsApp después de un pequeño scroll
+  
 const whatsappBtn = document.querySelector('.whatsapp-float');
 
 if (whatsappBtn) {
