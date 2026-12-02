@@ -57,7 +57,6 @@ p { margin: 0 0 1em; }
 .hero-bg { position: absolute; inset: 0; z-index: -1;
   background:
     linear-gradient(115deg, rgba(74, 18, 25, .94) 0%, rgba(107, 31, 42, .82) 55%, rgba(74, 18, 25, .9) 100%),
-    url("../assets/img/hero.jpg") center / cover no-repeat,
     var(--bordo-dark); }
 .hero-bg::after { content: ""; position: absolute; inset: 0; opacity: .07;
   background-image: repeating-linear-gradient(45deg, #fff 0 1px, transparent 1px 22px), repeating-linear-gradient(-45deg, #fff 0 1px, transparent 1px 22px); }
